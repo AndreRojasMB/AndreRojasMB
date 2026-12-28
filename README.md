@@ -23,9 +23,10 @@ Soy desarrollador web de Lima, Perú. Uso **JavaScript** desde 2022, **Python** 
 - **Aplicaciones web y datos.** En mis proyectos he trabajado con Node.js, PostgreSQL, APIs REST y Playwright. Me interesa el diseño de esquemas y la normalización de datos.
 - **Sistemas de gestión.** En la universidad aprendí a diseñar ERP y CRM y a organizar el trabajo con Scrum. En un ERP de panadería trabajé en ventas, inventario y producción.
 - **Aplicaciones móviles y videojuegos.** Formación práctica con React Native, Kotlin, Blender, Unity y Unreal Engine.
-- **Otros lenguajes y entornos que conozco.** Java, C#, WPF, Windows Forms, C++, Kotlin, PHP con Laravel, Python con Django y AngularJS.
+- **Otros lenguajes y entornos.** PHP con Laravel, C++, C# con WPF y Windows Forms, Java, Python con Django y AngularJS.
 - **Bases de datos.** Además de PostgreSQL, conozco MySQL, SQL Server, MariaDB, Oracle, MongoDB y Cassandra.
 - **Formación complementaria.** Arquitectura e ingeniería de software, aprendizaje automático y fundamentos de aprendizaje profundo.
+- **Próximo reto con Rust.** Quiero convertir la [demo de pedidos](https://andrerojasmb.github.io/pedidos.html) en una herramienta de línea de comandos que detecte duplicados antes de sumar los importes.
 
 ## Casos de trabajo
 
