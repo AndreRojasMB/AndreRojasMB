@@ -2,7 +2,7 @@
 
 [**Mi portafolio ↗**](https://andrerojasmb.github.io/) &nbsp; · &nbsp; [**Demo de pedidos ↗**](https://andrerojasmb.github.io/pedidos.html) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/franco-rojas-842138272/) &nbsp; · &nbsp; [**Repositorios ↗**](https://github.com/AndreRojasMB?tab=repositories&type=public)
 
-Soy desarrollador web de Lima, Perú. Construyo interfaces con **React y TypeScript** y automatizo tareas con **n8n, Python y FastAPI**. Estoy en la etapa de defensa de Ingeniería de Sistemas Informáticos en la Universidad Privada del Valle.
+Soy desarrollador web de Lima, Perú. Trabajo con **React** desde 2024. Construyo interfaces con **Next.js y TypeScript** y automatizo tareas con **n8n, Python y FastAPI**. Estoy en la etapa de defensa de Ingeniería de Sistemas Informáticos en la Universidad Privada del Valle.
 
 ## Sitios que puedes probar
 
@@ -17,6 +17,12 @@ Soy desarrollador web de Lima, Perú. Construyo interfaces con **React y TypeScr
 | [**Telegestión de luminarias**](https://github.com/AndreRojasMB/skills-introduction-to-github/tree/mi-feature) | Primera versión del inventario de alumbrado público con registro de mantenimiento. | Códigos QR, aplicaciones web |
 | [**Orquestador Prime**](https://github.com/AndreRojasMB/ORQUESTADOR-PRIME) | Dos modos de una CLI experimental para planificar una tarea y derivarla a un agente especializado. | TypeScript, OpenAI Agents SDK |
 | [**Catálogo de equipos**](https://github.com/AndreRojasMB/M-Osinaga) | Un catálogo de productos y servicios construido sobre la plantilla Minimal. | React, TypeScript, Material UI |
+
+## Tecnologías y formación
+
+- **Aplicaciones web y datos.** En mis proyectos he trabajado con Node.js, PostgreSQL, APIs REST y Playwright. Me interesa el diseño de esquemas y la normalización de datos.
+- **Otros lenguajes y entornos que conozco.** Java, C#, WPF, Windows Forms, C++, Kotlin, PHP con Laravel, Python con Django y AngularJS.
+- **Bases de datos.** Además de PostgreSQL, conozco MySQL, SQL Server, MariaDB, Oracle, MongoDB y Cassandra.
 
 ## Casos de trabajo
 
