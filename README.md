@@ -1,8 +1,8 @@
-![Franco Rojas, desarrollo web y automatización en Cochabamba, Bolivia](./portada.svg)
+![Franco Rojas, desarrollo web y automatización en Lima, Perú](./portada.svg)
 
 [**Mi portafolio ↗**](https://andrerojasmb.github.io/) &nbsp; · &nbsp; [**Demo de pedidos ↗**](https://andrerojasmb.github.io/pedidos.html) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/franco-rojas-842138272/) &nbsp; · &nbsp; [**Repositorios ↗**](https://github.com/AndreRojasMB?tab=repositories&type=public)
 
-Soy desarrollador peruano en Cochabamba. Construyo interfaces con **React y TypeScript** y automatizo tareas con **n8n, Python y FastAPI**. Estoy en la etapa de defensa de Ingeniería de Sistemas Informáticos en la Universidad Privada del Valle.
+Soy desarrollador web de Lima, Perú. Construyo interfaces con **React y TypeScript** y automatizo tareas con **n8n, Python y FastAPI**. Estoy en la etapa de defensa de Ingeniería de Sistemas Informáticos en la Universidad Privada del Valle.
 
 ## Sitios que puedes probar
 
@@ -32,7 +32,7 @@ Las órdenes llegaban por correo y las fotos del avance, por WhatsApp. Implement
 <details>
 <summary><strong>HomeHub</strong> · Cómo revisar dos anuncios de un mismo inmueble</summary>
 
-En este prototipo académico, una persona puede comparar las fuentes de dos anuncios, revisar sus diferencias y decidir si representan el mismo inmueble. El panel conserva el historial para poder rastrear la decisión. La demostración utiliza datos ficticios de Cochabamba.
+En este prototipo académico, una persona puede comparar las fuentes de dos anuncios, revisar sus diferencias y decidir si representan el mismo inmueble. El panel conserva el historial para poder rastrear la decisión. La demostración utiliza datos ficticios.
 
 **Herramientas** · Next.js, TypeScript, Express, Prisma y PostgreSQL. [Comparar dos anuncios de ejemplo](https://andrerojasmb.github.io/#proyecto-homehub).
 
@@ -41,7 +41,7 @@ En este prototipo académico, una persona puede comparar las fuentes de dos anun
 <details>
 <summary><strong>English</strong> · About my work</summary>
 
-I’m a web developer based in Cochabamba, Bolivia. I build tools for reviewing records and automating document workflows. My work includes a construction reporting workflow that connects email, WhatsApp and Google Drive, and an academic prototype for comparing real estate listings.
+I’m a web developer based in Lima, Peru. I build tools for reviewing records and automating document workflows. My work includes a construction reporting workflow that connects email, WhatsApp and Google Drive, and an academic prototype for comparing real estate listings.
 
 I’m interested in web development and automation roles, as well as freelance projects. [Contact me on LinkedIn](https://www.linkedin.com/in/franco-rojas-842138272/).
 
